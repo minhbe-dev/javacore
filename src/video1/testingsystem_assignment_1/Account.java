@@ -2,12 +2,12 @@ package video1.testingsystem_assignment_1;
 import java.util.Date;
 
 public class Account {
-    int accountID;
-    String email;
-    String userName;
-    String fullName;
-    int departmentID;
-    int positionID;
+    public int accountID;
+    public String email;
+    public String userName;
+    public String fullName;
+    public int departmentID;
+    public int positionID;
 
     Department department;
     Date createDate;
